@@ -1,2 +1,8 @@
 *.csv
 *.tar.gz
+Banking_Project/
+Zentej/
+
+TEXTSUMMARIZERAPP/
+Deep_learning/Text_Summarizer/
+Deep_learning/CNN_image_class/data/
